@@ -1,0 +1,50 @@
+1
+2026-12-01
+Rent
+4500
+Room share for December
+1
+2026-12-01
+Food
+120.50
+Breakfast with team
+1
+2026-12-02
+Travel
+45
+Bus pass top-up
+1
+2026-12-02
+Books
+349
+Second-hand DSA book
+1
+2026-12-03
+food
+250
+Lunch
+1
+2026-12-04
+Bills
+199
+Mobile recharge
+1
+2026-12-05
+Health
+86.25
+
+1
+2026-12-06
+Travel
+230
+Auto to the station
+1
+2026-12-06
+FOOD
+769.50
+Groceries
+2
+3
+food
+4
+5
