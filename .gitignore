@@ -1,0 +1,17 @@
+build/
+out/
+cmake-build-*/
+.vs/
+.vscode/
+.idea/
+*.exe
+*.o
+*.obj
+*.tmp
+/expenses
+/library
+/selfcheck
+/algo_tests
+/algo_bench
+/libreport
+/libmgr_tests

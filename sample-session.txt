@@ -1,0 +1,47 @@
+Expense tracker. Amounts are in rupees.
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 1
+Date (YYYY-MM-DD): 2026-12-03
+Category (Food/Travel/Rent/Bills/Books/Health/Other): snacks
+  Unknown category. Choose one of: Food/Travel/Rent/Bills/Books/Health/Other
+Category (Food/Travel/Rent/Bills/Books/Health/Other): food
+Amount in rupees (e.g. 250 or 99.50): 1,000
+  Write the amount like 250 or 99.50: more than 0, at most 10,00,000, up to 2 decimals.
+Amount in rupees (e.g. 250 or 99.50): 250
+Note (optional, up to 60 characters): Lunch
+Saved: 2026-12-03 Food Rs 250.00
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 1
+Date (YYYY-MM-DD): 2026-12-01
+Category (Food/Travel/Rent/Bills/Books/Health/Other): Rent
+Amount in rupees (e.g. 250 or 99.50): 4500
+Note (optional, up to 60 characters): Room share for December
+Saved: 2026-12-01 Rent Rs 4,500.00
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 2
+#   Date        Category           Amount  Note
+1   2026-12-03  Food            Rs 250.00  Lunch
+2   2026-12-01  Rent          Rs 4,500.00  Room share for December
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 3
+Category (Food/Travel/Rent/Bills/Books/Health/Other): FOOD
+Food: Rs 250.00 (1 expense)
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 4
+Total: Rs 4,750.00 across 2 expenses
+  Rent         Rs 4,500.00
+  Food           Rs 250.00
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 7
+Please type a number from 1 to 5.
+
+1) Add expense  2) List  3) Category total  4) Overall total  5) Quit
+Choose 1-5: 5
+
+Bye.
