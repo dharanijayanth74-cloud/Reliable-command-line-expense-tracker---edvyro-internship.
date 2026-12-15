@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reliable Command-Line Utility - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2S2 6.477 2 12s4.477 10 10 10" opacity=".5"/><path d="M13.488 6.446a.75.75 0 0 1 .53.918l-2.588 9.66a.75.75 0 0 1-1.449-.389l2.589-9.659a.75.75 0 0 1 .918-.53M14.97 8.47a.75.75 0 0 1 1.06 0l.209.208c.635.635 1.165 1.165 1.529 1.642c.384.504.654 1.036.654 1.68s-.27 1.176-.654 1.68c-.364.477-.894 1.007-1.53 1.642l-.208.208a.75.75 0 1 1-1.06-1.06l.171-.172c.682-.682 1.139-1.14 1.434-1.528c.283-.37.347-.586.347-.77s-.064-.4-.347-.77c-.295-.387-.752-.846-1.434-1.528l-.171-.172a.75.75 0 0 1 0-1.06m-7 0a.75.75 0 0 1 1.06 1.06l-.171.172c-.682.682-1.138 1.14-1.434 1.528c-.283.37-.346.586-.346.77s.063.4.346.77c.296.387.752.846 1.434 1.528l.172.172a.75.75 0 1 1-1.061 1.06l-.208-.208c-.636-.635-1.166-1.165-1.53-1.642c-.384-.504-.653-1.036-.653-1.68s.27-1.176.653-1.68c.364-.477.894-1.007 1.53-1.642z"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">C++ Programming &middot; Task 1</div>
+<h1>Reliable Command-Line Utility</h1>
+<p>Build a menu-driven expense tracker with validated input, clear functions, and readable terminal output.</p>
+<div class="chips"><span>Beginner-friendly</span><span>2–3 hours</span><span>15 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>A student hostel committee wants a tiny offline tool so residents can note what they spend and see where the money goes, without a spreadsheet or an app that needs internet.</p><p>Build a menu-driven C++ expense tracker: add an expense (date, category, amount, note), list them, total one category and total everything. Nothing a user types may crash it or make it loop forever.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>src/expense.h</code></td><td>The Expense struct and the seven functions, each with its exact rules (done).</td></tr><tr><td><code>src/expense.cpp</code></td><td>Your work: parseAmount, isValidDate, normaliseCategory, the totals and formatRupees (TODOs).</td></tr><tr><td><code>src/main.cpp</code></td><td>Menu loop and safe line reading (done); the four screens are TODOs.</td></tr><tr><td><code>tests/selfcheck.cpp</code></td><td>27 checks of expense.cpp without a test library; run it after every function.</td></tr><tr><td><code>CMakeLists.txt</code></td><td>CMake build: the program, the self-check and a CTest entry, with warnings on.</td></tr><tr><td><code>inputs/normal-session.txt</code></td><td>Nine expenses, a list, the Food total and the overall total, typed for you.</td></tr><tr><td><code>inputs/bad-input-session.txt</code></td><td>Every kind of wrong answer, each followed by a right one.</td></tr><tr><td><code>inputs/eof-midway.txt</code></td><td>Input that ends in the middle of an expense: the program must stop cleanly.</td></tr><tr><td><code>inputs/README.md</code></td><td>How to feed the input files to the program and exactly what you should see.</td></tr><tr><td><code>sample-session.txt</code></td><td>A finished program in use (one possible look): refusals, list, totals.</td></tr><tr><td><code>docs/input-handling-guide.md</code></td><td>Why cin &gt;&gt; loops forever, getline and end of input, paise not double, stoi traps, setw.</td></tr><tr><td><code>test-cases.md</code></td><td>20 manual test cases with expected results and a Pass/Fail column.</td></tr><tr><td><code>README_template.md</code></td><td>README to complete: build, run, design decisions, tests, screenshots.</td></tr><tr><td><code>.gitignore</code></td><td>Keeps build folders and executables out of Git.</td></tr><tr><td><code>checklist.md</code></td><td>Tick-box list of everything the task needs.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Build and run the starter (README_template.md has the commands). The menu works; each screen says "Not done yet". Then build and run <code>selfcheck</code>: <strong>10 passed, 17 failed</strong>. The 10 are "is refused" checks that pass because the empty functions refuse everything.</li><li>Write the functions in <code>src/expense.cpp</code> one at a time, running <code>selfcheck</code> after each, until it says 27 passed.</li><li>Write the four screens in <code>src/main.cpp</code>. Read <code>docs/input-handling-guide.md</code> first.</li><li>Feed the three files in <code>inputs/</code> to your program and compare with <code>inputs/README.md</code>; then do <code>test-cases.md</code> by hand.</li><li>Complete the README, take the three screenshots and push to GitHub.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Define expense fields and the menu-driven user flow.</li><li>Implement add, list, category total, and overall total actions.</li><li>Handle invalid values and unexpected input without crashing.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Nothing typed can crash it or make it loop: letters, empty lines, huge numbers, end of input.</li><li>Totals are exact to the paisa: long long paise, never double.</li><li>Every refusal says what is wrong and what to type instead.</li><li>Zero compiler warnings with -Wall -Wextra.</li><li>Small functions with one job each; main() only runs the menu.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Using double for money: totals like 1139.9999999.</li><li>Reading numbers with cin >>: one letter makes the menu print itself forever.</li><li>Not checking what getline returns: Ctrl+Z or the end of a piped file loops forever.</li><li>std::stoi without checks: "12abc" becomes 12 and "abc" throws.</li><li>Everything inside main(): impossible to test.</li></ul>
+<h2>Free tools that work for this task</h2><p>A C++17 compiler: g++ (MSYS2 / MinGW-w64 on Windows), clang++ or Visual Studio 2022, CMake 3.16+ (optional for Tasks 1-3), VS Code with the C/C++ extension, CLion or Visual Studio, Git and GitHub.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> C++ source repository, build instructions, and sample execution screenshots.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/cpp-programming-task-1.html">https://edvyro.in/datasets/task-kits/cpp-programming-task-1.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>
